@@ -1,14 +1,14 @@
 {
-  "version": "51.4.0",
-  "label": "51.4B",
-  "notes": "Sudeste Helios 51.4B",
-  "pub_date": "2026-11-28T04:05:53Z",
+  "version": "51.5.0",
+  "label": "51.5B",
+  "notes": "Sudeste Helios 51.5B",
+  "pub_date": "2026-11-28T04:13:51Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQTlaajVXQ1AxTUNyTlhOdXNjbkVlUXRMdFVBVDVQYlhSNVRiZjRnaDh4S2kwWDdNTml5QXU5V3h1ZDRrTzBKQmE1SDRDdHQybitBaHA0djRZWXU5VW95b0lGcWhncGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODM4NjU5CWZpbGU6U3VkZXN0ZSBIZWxpb3MuYXBwLnRhci5negl2ZXJzaW9uOjUxLjQuMApiMTQ2bGVCM0YwRmhWRjlIZ21pbGFaL3dPNDRXUHA5WVdRWWozRWx5NVg3MXIrcnVlRkc0RFJVWWJOcFlJcmY0QkpoTUJ2QkpUMXlQdk1vQUxNZjhEdz09Cg==",
-      "url": "https://github.com/eduardoruisjbv/SUDESTE-HELIOS-ATUALIZACOES/releases/download/v51.4B/Sudeste.Helios.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQTlaajVXQ1AxTUZpdy8zZE5kSWpVMmNYTStydHRtTXdzR242ams1UU1WZVNWV1NNNVdhMC9ObUFBWmxyV0RzYkJzTnA3UVNGZm8vQ3FSWjdGWU5MTkJ1SHNrVnhkaVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODM5MDk0CWZpbGU6U3VkZXN0ZSBIZWxpb3MuYXBwLnRhci5negl2ZXJzaW9uOjUxLjUuMApmU0k0MDNldXNObzkrMjVBenpIMW5IT1VNSEU1eGRhQmdDbW5tNDdXOWlzRmpoenQ5dHg4Nkk5dnVqYU56WkI0OE9DOFUzOTNLTHRyb3crSTJYTENCdz09Cg==",
+      "url": "https://github.com/eduardoruisjbv/SUDESTE-HELIOS-ATUALIZACOES/releases/download/v51.5B/Sudeste.Helios.app.tar.gz"
     }
   },
-  "dmg": "https://github.com/eduardoruisjbv/SUDESTE-HELIOS-ATUALIZACOES/releases/download/v51.4B/Sudeste.Helios_51.4.0_aarch64.dmg",
-  "size": 10078453
+  "dmg": "https://github.com/eduardoruisjbv/SUDESTE-HELIOS-ATUALIZACOES/releases/download/v51.5B/Sudeste.Helios_51.5.0_aarch64.dmg",
+  "size": 10079480
 }
