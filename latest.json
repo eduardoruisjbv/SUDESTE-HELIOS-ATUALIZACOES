@@ -7,14 +7,8 @@
     "darwin-aarch64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQTlaajVXQ1AxTU1EMWM5dm54QmcyeVpQNjNhOVNPMW03b1RhNFRkK2hyY0NWVXRSaVBXb08vRG5iRW5iOVJlVEprWlZiUUU3SXdXUTZOWis1TEVjenRoS3NlWURFTFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk4OTYwCWZpbGU6U3VkZXN0ZSBIZWxpb3MuYXBwLnRhci5negl2ZXJzaW9uOjUyLjMuMApLMEI2NUg5Nnl0SUVRMWNBN3M2Y1pWUExPU2t5NG1uKzAvNmhvenBSMytTc1hOVkNDUkVrcmR0WkJHZU5qZjlxUk9vdXQrbkZKUlNGc05rQ0tXem1EQT09Cg==",
       "url": "https://github.com/eduardoruisjbv/SUDESTE-HELIOS-ATUALIZACOES/releases/download/v52.3B/Sudeste.Helios.app.tar.gz"
-    },
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQTlaajVXQ1AxTUlyeXNnQzNGVFlmcFQzYkg3RjRCMXpVUE5ySDZoN2JFbG9EZVYvYmRGTWRCL0xuQURqWEpFcXQySlZrUmcrS0FOR1p1Vm8vWVZvVUxNMWJmaE5UaFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk5MzY5CWZpbGU6U3VkZXN0ZSBIZWxpb3NfNTIuMy4wX3g2NC1zZXR1cC5leGUKME5uK1UrZHFjQ1dzY2ZLazQyMVp1cFFhWFp6aHgzOXUvSzZ3UldUOVFGd0pGdU92bkFuaGd2Q0RDNGlZNk9oVWRZdWkxUHJ4WUJGN2lyWG9ibmtWQVE9PQo=",
-      "url": "https://github.com/eduardoruisjbv/SUDESTE-HELIOS-ATUALIZACOES/releases/download/v52.3B/Sudeste.Helios_52.3.0_x64-setup.exe"
     }
   },
   "dmg": "https://github.com/eduardoruisjbv/SUDESTE-HELIOS-ATUALIZACOES/releases/download/v52.3B/Sudeste.Helios_52.3.0_aarch64.dmg",
-  "size": 10151586,
-  "exe": "https://github.com/eduardoruisjbv/SUDESTE-HELIOS-ATUALIZACOES/releases/download/v52.3B/Sudeste.Helios_52.3.0_x64-setup.exe",
-  "exe_size": 3668880
+  "size": 10151586
 }

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>Sudeste Helios</title>
-<meta name="description" content="Estudos fotovoltaicos em 3D para Mac e Windows.">
+<meta name="description" content="Estudos fotovoltaicos em 3D para Mac.">
 <link rel="icon" href="assets/icone.png">
 <style>
   :root {
@@ -31,7 +31,6 @@
          padding: 9px 26px; border-radius: 980px; transition: background .15s; }
   .btn:hover { background: var(--blue-hover); }
   .btn[aria-disabled="true"] { opacity: .5; pointer-events: none; }
-  .win { margin-left: 14px; color: var(--blue); font-size: 15px; text-decoration: none; } .win:hover { text-decoration: underline; }
   .ver { color: var(--muted); font-size: 13px; }
 
   .facts { display: grid; grid-template-columns: repeat(4, 1fr); margin: 44px 0 36px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
@@ -74,7 +73,6 @@
       <p class="by">Sudeste Energia Solar</p>
       <div class="get">
         <a class="btn" id="get" href="https://github.com/eduardoruisjbv/SUDESTE-HELIOS-ATUALIZACOES/releases/latest" aria-disabled="false">Obter</a>
-        <a class="win" id="getWin" hidden>Baixar para Windows (experimental)</a>
         <span class="ver" id="ver"></span>
       </div>
     </div>
@@ -85,7 +83,6 @@
     <div><dt>Tamanho</dt><dd id="size">—</dd><small>instalador</small></div>
     <div><dt>Requer</dt><dd>macOS 15</dd><small>ou mais novo</small></div>
     <div><dt>Mac</dt><dd>Chip Apple</dd><small>M1 ou mais novo</small></div>
-    <div id="winReq" hidden><dt>Windows</dt><dd>10 ou 11</dd><small>64 bits</small></div>
   </dl>
 
   <div class="shots" aria-label="Imagens do app">
@@ -97,7 +94,6 @@
   <p class="about">Projete usinas solares em 3D: fileiras sobre o terreno real, sombras, geração estimada e estruturas. O app se atualiza sozinho.</p>
 
   <p class="hint"><b>Primeira vez?</b> Abra o arquivo baixado e arraste o Sudeste Helios para Aplicativos. Ao abrir, se o Mac pedir, vá em Ajustes do Sistema › Privacidade e Segurança › <b>Abrir Mesmo Assim</b>.</p>
-  <p class="hint" id="winHint" hidden><b>No Windows (totalmente experimental, só para testes):</b> abra o instalador. Se aparecer “O Windows protegeu o computador”, clique em <b>Mais informações</b> › <b>Executar assim mesmo</b>.</p>
 
   <footer>© Sudeste Energia Solar</footer>
 </main>
@@ -110,7 +106,6 @@
     if (d.pub_date) document.getElementById('date').textContent = new Date(d.pub_date).toLocaleDateString('pt-BR', { day: 'numeric', month: 'short', year: 'numeric' });
     if (d.size) document.getElementById('size').textContent = (d.size / 1048576).toFixed(1).replace('.', ',') + ' MB';
     if (d.dmg) document.getElementById('get').href = d.dmg;
-    if (d.exe) { const w = document.getElementById('getWin'); w.href = d.exe; for (const id of ['getWin', 'winReq', 'winHint']) document.getElementById(id).hidden = false; }
   }).catch(() => {});
 </script>
 </body>
