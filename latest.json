@@ -1,14 +1,14 @@
 {
-  "version": "53.7.0",
-  "label": "53.7B",
-  "notes": "Cache de sombras e cadência por tela",
-  "pub_date": "2026-11-30T23:42:24Z",
+  "version": "53.8.0",
+  "label": "53.8B",
+  "notes": "Prévia do controle de luz do dia",
+  "pub_date": "2026-11-30T23:54:33Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQTlaajVXQ1AxTU9hQndpczN2SXZDbjQyS1REcmtLRkdLUElhekhBVmV1K0ZDUUpCNFRoNWx3YkwweU9Pa1QxMjJ6T1hac3Fkd0h5YlVyY3AzMEtiVmdwcHl3OVFqTkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDgyMTMzCWZpbGU6U3VkZXN0ZSBIZWxpb3MuYXBwLnRhci5negl2ZXJzaW9uOjUzLjcuMApKZ0dqR1hkUWJEdEJKZ3ZpNTd2RXkrRzFONkw5UTYyY1hkNUM1Y0kvMEZFMi8yQnUzaXZDOHM3Nlg4WitWeTJUMm9hbDYzZmxiU1h0Tm1va0JUbzVBZz09Cg==",
-      "url": "https://github.com/eduardoruisjbv/SUDESTE-HELIOS-ATUALIZACOES/releases/download/v53.7B/Sudeste.Helios.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQTlaajVXQ1AxTUJwYTZ6NDV5bVdQMkkzZE43bzVGWEFndUZ0VG1HTUFNNDIrTVhZRlVNT3BXY0c4VTYrOTdjMWNteWhYOUNRdzgxQ0VKeFZqeUJhM3lESllQTUo2a0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDgyNzc4CWZpbGU6U3VkZXN0ZSBIZWxpb3MuYXBwLnRhci5negl2ZXJzaW9uOjUzLjguMAo2U1h4YWhMeVlPV2VOYndlTEhyZlJONVRjenUvUHJLQ2tVUHRxTlFHOEI3NHNiak5DZ0QvYmd1OU9uUUgvZ0V0YWJ2NDgwMFEvT2FhQzB2QnZIV0lCQT09Cg==",
+      "url": "https://github.com/eduardoruisjbv/SUDESTE-HELIOS-ATUALIZACOES/releases/download/v53.8B/Sudeste.Helios.app.tar.gz"
     }
   },
-  "dmg": "https://github.com/eduardoruisjbv/SUDESTE-HELIOS-ATUALIZACOES/releases/download/v53.7B/Sudeste.Helios_53.7.0_aarch64.dmg",
-  "size": 10357100
+  "dmg": "https://github.com/eduardoruisjbv/SUDESTE-HELIOS-ATUALIZACOES/releases/download/v53.8B/Sudeste.Helios_53.8.0_aarch64.dmg",
+  "size": 10358988
 }
