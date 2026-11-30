@@ -1,14 +1,14 @@
 {
-  "version": "53.6.0",
-  "label": "53.6B",
-  "notes": "Diagnóstico de interação com o Metal",
-  "pub_date": "2026-11-30T21:56:42Z",
+  "version": "53.7.0",
+  "label": "53.7B",
+  "notes": "Cache de sombras e cadência por tela",
+  "pub_date": "2026-11-30T23:42:24Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQTlaajVXQ1AxTUpNS1lDeThoaThrQmFHSzR3ZWI2WVdHd3JxZEZvRURCRzQzVDlTZjFOOTN4bUF6RjlVWUtZN3JnVG1yWlIrOXJ3LzVITE84OG1zNnpCeUpTYit0aFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDc1NzkzCWZpbGU6U3VkZXN0ZSBIZWxpb3MuYXBwLnRhci5negl2ZXJzaW9uOjUzLjYuMApqdzhnWGtocXZxNzdFUW13WWE0MHVOeG84YVpQZitDMkZPSVZZZzV0T3ZmVmJOcHNzb2h1eklwVmlaSGVZaURQWi83Y3pKOVZ6MDQ5dVBjQVhIZDlDQT09Cg==",
-      "url": "https://github.com/eduardoruisjbv/SUDESTE-HELIOS-ATUALIZACOES/releases/download/v53.6B/Sudeste.Helios.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQTlaajVXQ1AxTU9hQndpczN2SXZDbjQyS1REcmtLRkdLUElhekhBVmV1K0ZDUUpCNFRoNWx3YkwweU9Pa1QxMjJ6T1hac3Fkd0h5YlVyY3AzMEtiVmdwcHl3OVFqTkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDgyMTMzCWZpbGU6U3VkZXN0ZSBIZWxpb3MuYXBwLnRhci5negl2ZXJzaW9uOjUzLjcuMApKZ0dqR1hkUWJEdEJKZ3ZpNTd2RXkrRzFONkw5UTYyY1hkNUM1Y0kvMEZFMi8yQnUzaXZDOHM3Nlg4WitWeTJUMm9hbDYzZmxiU1h0Tm1va0JUbzVBZz09Cg==",
+      "url": "https://github.com/eduardoruisjbv/SUDESTE-HELIOS-ATUALIZACOES/releases/download/v53.7B/Sudeste.Helios.app.tar.gz"
     }
   },
-  "dmg": "https://github.com/eduardoruisjbv/SUDESTE-HELIOS-ATUALIZACOES/releases/download/v53.6B/Sudeste.Helios_53.6.0_aarch64.dmg",
-  "size": 10355741
+  "dmg": "https://github.com/eduardoruisjbv/SUDESTE-HELIOS-ATUALIZACOES/releases/download/v53.7B/Sudeste.Helios_53.7.0_aarch64.dmg",
+  "size": 10357100
 }
